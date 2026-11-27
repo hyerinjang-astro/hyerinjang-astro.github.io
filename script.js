@@ -216,7 +216,7 @@ if (hero) {
           .trim();
 
         const titleLink = document.createElement('a');
-        titleLink.href = `https://doi.org/${doi}`;
+        titleLink.href = validUrl(pub.url) || `https://doi.org/${doi}`;
         titleLink.target = '_blank';
         titleLink.rel = 'noopener noreferrer';
         titleLink.textContent = pub.title;
