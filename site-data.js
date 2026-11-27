@@ -62,7 +62,8 @@ window.SITE_DATA = {
       title: "Dust mineralogy and variability of the inner PDS 70 disk: Insights from JWST/MIRI MRS and Spitzer IRS observations",
       authors: "Hyerin Jang, Rens Waters, Till Kaeufer et al.",
       journal: "A&A",
-      DOI: "10.1051/0004-6361/202451589"
+      DOI: "10.1051/0004-6361/202451589",
+      url: "https://www.aanda.org/articles/aa/full_html/2024/11/aa51589-24/aa51589-24.html"
     },
     {
       year: "2024",
